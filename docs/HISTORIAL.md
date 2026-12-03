@@ -54,6 +54,12 @@ _Una línea por decisión. Evita que la IA proponga de nuevo algo ya descartado.
 
 _Una entrada por cada push o cierre de tarea._
 
+### 2026-12-03 · `docs/stack-diagram` · diagrama de arquitectura del stack en `README.md`
+- **Qué:** Se generó el diagrama de arquitectura del stack (`stack-diagram`) en variantes claro y oscuro (`docs/stack-diagram.png` y `docs/stack-diagram-dark.png`) con logos oficiales (Astro 5, Tailwind CSS v4, JavaScript, OpenStreetMap, Cloudflare Pages, GitHub y GitHub Actions) y se integró en `README.md` con `<picture>`.
+- **Archivos clave:** `README.md`, `docs/stack-diagram.png`, `docs/stack-diagram-dark.png`, `docs/HISTORIAL.md`
+- **Agente(s):** orquestador, docs-seo
+- **Notas:** Validado con `npm run lint`, `npm run format:check` y `npm run build`.
+
 ### 2026-11-12 · `phase/05-launch` · auditoria y hardening tecnico v1.0.1
 - **Qué:** Implementación de las 5 tareas de pulido técnico post-auditoría: (1) cabeceras HTTP de seguridad para Cloudflare Pages en `public/_headers`, (2) dominio real `https://huellitas-vet.pages.dev` en `astro.config.mjs`, `Layout.astro` (canonical, Schema.org JSON-LD), `robots.txt` e incorporación de `public/og-image.jpg` con URL absoluta, (3) cálculo dinámico de la fecha actual y los próximos 5 días hábiles en `/agendar` saltando domingos y sincronizando min/value, (4) corrección de anclajes relativos en `Footer.astro` a `/#...` y exclusión de enlaces `target="_blank"` o descargas en el modal de salida de `BookingModal.astro`, (5) unificación de consistencia del horario dominical en `Schedule.astro` (domingos exclusivo urgencias 24/7).
 - **Archivos clave:** `public/_headers`, `public/og-image.jpg`, `public/robots.txt`, `astro.config.mjs`, `src/layouts/Layout.astro`, `src/pages/agendar.astro`, `src/components/Footer.astro`, `src/components/BookingModal.astro`, `src/components/Schedule.astro`, `docs/HISTORIAL.md`

@@ -127,6 +127,13 @@ Este proyecto forma parte de mi **portafolio profesional de desarrollo web** y f
 
 ## 🏛️ Arquitectura y Decisiones Técnicas
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/stack-diagram-dark.png" />
+  <img src="docs/stack-diagram.png" alt="Diagrama de arquitectura del stack de Clínica Veterinaria Huellitas: Astro 5, Tailwind CSS v4, JavaScript, OpenStreetMap, Cloudflare Pages y GitHub Actions" width="100%" />
+</picture>
+
+<br /><br />
+
 | Decisión | Justificación Técnica | Alternativa Descartada |
 | :--- | :--- | :--- |
 | **Astro 5 (SSG)** | Genera HTML puro compilado en el build. Cero consumo de CPU en el servidor y velocidad de carga instantánea (TTFB < 50ms). | Next.js / SSR tradicional (innecesario para un sitio que no requiere render dinámico por petición). |
